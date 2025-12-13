@@ -1,2 +1,5 @@
-require("liano.core")
-require("liano.lazy")
+require("liamarguedas.base")
+require("liamarguedas.lazy")
+require("liamarguedas.plugins")
+require("liamarguedas.lsp")
+
