@@ -5,6 +5,7 @@ local opt = vim.opt
 
 opt.relativenumber = true
 opt.number = true
+vim.api.nvim_set_hl(0, "EndOfBuffer", { fg = "bg" })
 
 -- tabs & indentation
 opt.tabstop = 4 -- 2 spaces for tabs (prettier default)
@@ -42,8 +43,8 @@ opt.swapfile = false
 opt.iskeyword:append("-")
 opt.iskeyword:append("_")
 
-opt.laststatus = 3   -- single global statusline
-opt.cmdheight = 1   -- prevents empty command gap
+opt.laststatus = 3 -- single global statusline
+opt.cmdheight = 1 -- prevents empty command gap
 
 opt.cmdheight = 0
 opt.showmode = false
@@ -58,32 +59,27 @@ vim.cmd([[
   cnoreabbrev Qa qa
 ]])
 
-
 function _G.Winbar()
-  local ft = vim.bo.filetype
+	local ft = vim.bo.filetype
 
-  -- NvimTree: show friendly label
-  if ft == "NvimTree" then
-    return "  Files"
-  end
+	-- NvimTree: show friendly label
+	if ft == "NvimTree" then
+		return "  Files"
+	end
 
-  -- Disable winbar for these filetypes
-  if ft == "TelescopePrompt"
-    or ft == "TelescopeResults"
-    or ft == "lazy"
-    or ft == "help"
-  then
-    return ""
-  end
+	-- Disable winbar for these filetypes
+	if ft == "TelescopePrompt" or ft == "TelescopeResults" or ft == "lazy" or ft == "help" then
+		return ""
+	end
 
-  -- File name only (no path)
-  local filename = vim.fn.expand("%:t")
-  if filename == "" then
-    return ""
-  end
+	-- File name only (no path)
+	local filename = vim.fn.expand("%:t")
+	if filename == "" then
+		return ""
+	end
 
-  -- Optional modified indicator
-  local modified = vim.bo.modified and " ●" or ""
+	-- Optional modified indicator
+	local modified = vim.bo.modified and " ●" or ""
 
-  return "  " .. filename .. modified
+	return "  " .. filename .. modified
 end
