@@ -3,7 +3,7 @@ return {
   dependencies = {
     "MunifTanjim/nui.nvim",
   },
-  event = "VeryLazy",
+  lazy = true,
   config = function()
     require("fine-cmdline").setup({
       cmdline = {

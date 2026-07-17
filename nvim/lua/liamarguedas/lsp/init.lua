@@ -1,4 +1,3 @@
-require("liamarguedas.lsp.pyright")
+require("liamarguedas.lsp.pylsp")
 require("liamarguedas.lsp.ruff")
-require("liamarguedas.lsp.format")
 

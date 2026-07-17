@@ -1,0 +1,173 @@
+--- Startup times for process: Primary (or UI client) ---
+
+times in msec
+ clock   self+sourced   self:  sourced script
+ clock   elapsed:              other lines
+
+000.004  000.004: --- NVIM STARTING ---
+000.047  000.043: event init
+000.152  000.105: early init
+010.294  010.143: locale set
+010.336  000.042: init first window
+010.911  000.575: inits 1
+010.927  000.016: window checked
+010.932  000.005: parsing arguments
+011.760  000.282  000.282: require('vim.shared')
+012.239  000.125  000.125: require('vim.inspect')
+012.431  000.177  000.177: require('vim._options')
+012.434  000.668  000.366: require('vim._editor')
+012.436  001.029  000.079: require('vim._init_packages')
+012.442  000.481: init lua interpreter
+031.510  019.068: nvim_ui_attach
+031.868  000.358: nvim_set_client_info
+031.880  000.012: --- NVIM STARTED ---
+
+--- Startup times for process: Embedded ---
+
+times in msec
+ clock   self+sourced   self:  sourced script
+ clock   elapsed:              other lines
+
+000.003  000.003: --- NVIM STARTING ---
+000.029  000.025: event init
+000.121  000.092: early init
+010.382  010.261: locale set
+010.412  000.030: init first window
+010.802  000.390: inits 1
+010.812  000.010: window checked
+010.816  000.004: parsing arguments
+011.621  000.268  000.268: require('vim.shared')
+012.088  000.126  000.126: require('vim.inspect')
+012.272  000.167  000.167: require('vim._options')
+012.275  000.649  000.356: require('vim._editor')
+012.277  000.991  000.075: require('vim._init_packages')
+012.283  000.476: init lua interpreter
+012.460  000.177: expanding arguments
+012.480  000.020: inits 2
+012.691  000.211: init highlight
+012.693  000.002: waiting for UI
+012.756  000.063: done waiting for UI
+012.780  000.024: clear screen
+013.136  000.026  000.026: require('vim.keymap')
+013.686  000.124  000.124: sourcing nvim_exec2()
+016.834  004.052  003.901: require('vim._defaults')
+016.840  000.009: init default mappings & autocommands
+017.777  000.089  000.089: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\ftplugin.vim
+018.040  000.047  000.047: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\indent.vim
+018.607  000.004  000.004: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+018.618  000.002  000.002: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+018.773  000.006  000.006: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+018.777  000.312  000.300: require('liamarguedas.base.options')
+019.112  000.333  000.333: require('liamarguedas.base.keymaps')
+019.116  000.785  000.140: require('liamarguedas.base')
+020.175  000.882  000.882: require('lazy')
+020.209  000.016  000.016: require('ffi')
+020.656  000.232  000.232: require('vim.fs')
+020.908  000.248  000.248: require('vim.uri')
+020.920  000.708  000.228: require('vim.loader')
+021.207  000.229  000.229: require('lazy.stats')
+021.630  000.173  000.173: require('lazy.core.util')
+021.810  000.175  000.175: require('lazy.core.config')
+022.198  000.179  000.179: require('lazy.core.handler')
+022.687  000.162  000.162: require('lazy.pkg')
+022.693  000.315  000.154: require('lazy.core.meta')
+022.698  000.495  000.180: require('lazy.core.plugin')
+022.702  000.888  000.213: require('lazy.core.loader')
+023.172  000.138  000.138: require('lazy.core.fragments')
+024.335  000.159  000.159: require('liamarguedas.plugins.lsp')
+024.474  000.135  000.135: require('liamarguedas.plugins.nvim-cmp')
+024.850  000.371  000.371: require('liamarguedas.plugins.treesitter')
+025.224  000.368  000.368: require('liamarguedas.plugins.telescope')
+025.655  000.426  000.426: require('liamarguedas.plugins.comment')
+026.034  000.374  000.374: require('liamarguedas.plugins.autopairs')
+026.500  000.460  000.460: require('liamarguedas.plugins.nvim-tree')
+026.679  000.173  000.173: require('liamarguedas.plugins.colorscheme')
+027.152  000.467  000.467: require('liamarguedas.plugins.lualine')
+027.761  000.602  000.602: require('liamarguedas.plugins.fine-cmdline')
+035.867  000.178  000.178: require('lazy.core.handler.event')
+035.878  000.385  000.207: require('lazy.core.handler.ft')
+036.027  000.145  000.145: require('lazy.core.handler.keys')
+036.173  000.141  000.141: require('lazy.core.handler.cmd')
+037.350  000.596  000.596: sourcing nvim_exec2() called at C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/filetype.lua:0
+037.359  000.752  000.156: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/filetype.lua
+037.370  000.988  000.236: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+037.454  000.002  000.002: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+037.469  000.001  000.001: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+043.478  002.387  002.387: sourcing C:\Users\Admin\AppData\Local\nvim-data\lazy\gruvbox\colors\gruvbox.vim
+043.491  006.014  003.627: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+044.038  000.113  000.113: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/editorconfig.lua
+044.050  000.370  000.257: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+044.342  000.124  000.124: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/gzip.vim
+044.353  000.296  000.172: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+044.622  000.110  000.110: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/man.lua
+044.634  000.274  000.164: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+045.860  000.156  000.156: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\pack\dist\opt\matchit\plugin\matchit.vim
+045.910  001.122  000.967: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/matchit.vim
+045.918  001.278  000.156: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+046.258  000.191  000.191: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/matchparen.vim
+046.278  000.353  000.162: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+059.921  000.334  000.334: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\pack\dist\opt\netrw\plugin\netrwPlugin.vim
+060.022  013.534  013.200: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/netrwPlugin.vim
+060.033  013.745  000.211: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+060.392  000.163  000.163: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/osc52.lua
+060.405  000.352  000.189: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+060.978  000.312  000.312: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/rplugin.vim
+060.989  000.578  000.266: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+061.210  000.059  000.059: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/shada.vim
+061.220  000.223  000.164: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+061.489  000.075  000.075: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/spellfile.vim
+061.502  000.258  000.183: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+061.756  000.080  000.080: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/tarPlugin.vim
+061.767  000.259  000.179: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+062.266  000.133  000.133: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/tohtml.lua
+062.279  000.504  000.371: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+062.506  000.041  000.041: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/tutor.vim
+062.517  000.231  000.190: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+062.795  000.104  000.104: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/plugin/zipPlugin.vim
+062.806  000.283  000.179: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+062.948  043.830  010.406: require('liamarguedas.lazy')
+063.261  000.142  000.142: require('liamarguedas.plugins.lsp')
+063.374  000.108  000.108: require('liamarguedas.plugins.nvim-cmp')
+063.482  000.104  000.104: require('liamarguedas.plugins.treesitter')
+063.589  000.103  000.103: require('liamarguedas.plugins.telescope')
+063.689  000.096  000.096: require('liamarguedas.plugins.comment')
+063.792  000.099  000.099: require('liamarguedas.plugins.autopairs')
+063.899  000.103  000.103: require('liamarguedas.plugins.nvim-tree')
+064.012  000.109  000.109: require('liamarguedas.plugins.colorscheme')
+064.159  000.143  000.143: require('liamarguedas.plugins.lualine')
+064.381  000.157  000.157: require('liamarguedas.plugins.fine-cmdline')
+064.386  001.433  000.270: require('liamarguedas.plugins')
+065.713  000.230  000.230: require('vim.lsp.log')
+066.492  000.773  000.773: require('vim.lsp.protocol')
+066.841  000.344  000.344: require('vim.lsp.util')
+067.441  000.316  000.316: require('vim.lsp.sync')
+067.448  000.601  000.285: require('vim.lsp._changetracking')
+067.754  000.142  000.142: require('vim.lsp._transport')
+067.765  000.314  000.172: require('vim.lsp.rpc')
+067.794  002.655  000.393: require('vim.lsp')
+068.921  000.005  000.005: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+068.942  000.001  000.001: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+070.119  000.142  000.142: require('cmp_nvim_lsp.source')
+070.125  000.917  000.775: require('cmp_nvim_lsp')
+070.141  001.037  000.120: sourcing C:/Users/Admin/AppData/Local/nvim-data/lazy/cmp-nvim-lsp/after/plugin/cmp_nvim_lsp.lua
+070.154  001.167  000.130: sourcing nvim_exec2() called at C:\Users\Admin\AppData\Local\nvim\init.lua:0
+070.164  002.330  001.156: require('cmp_nvim_lsp')
+073.289  008.525  003.539: require('liamarguedas.lsp.pylsp')
+076.676  003.382  003.382: require('liamarguedas.lsp.ruff')
+077.078  000.397  000.397: require('liamarguedas.lsp.format')
+077.083  012.694  000.390: require('liamarguedas.lsp')
+077.085  058.808  000.065: sourcing C:\Users\Admin\AppData\Local\nvim\init.lua
+077.119  001.335: sourcing vimrc file(s)
+077.500  000.100  000.100: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\filetype.lua
+078.897  000.127  000.127: sourcing C:\Users\Admin\scoop\apps\neovim\current\share\nvim\runtime\syntax\synload.vim
+079.050  000.770  000.643: sourcing C:\Users\Admin\scoop\apps\neovim\current\share/nvim/runtime/syntax/syntax.vim
+079.079  001.089: inits 3
+081.161  002.082: reading ShaDa
+082.532  001.214  001.214: require('vim.filetype')
+092.672  009.905  009.905: require('vim.filetype.detect')
+092.996  000.716: reading stdin
+093.005  000.009: opening buffers
+093.023  000.018: BufEnter autocommands
+093.028  000.005: editing files in windows
+093.038  000.009: --- NVIM STARTED ---
+

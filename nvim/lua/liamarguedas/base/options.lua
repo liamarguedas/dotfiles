@@ -7,6 +7,9 @@ opt.relativenumber = true
 opt.number = true
 vim.api.nvim_set_hl(0, "EndOfBuffer", { fg = "bg" })
 
+-- Hide end-of-buffer tildes (~)
+opt.fillchars:append({ eob = " " })
+
 -- tabs & indentation
 opt.tabstop = 4 -- 2 spaces for tabs (prettier default)
 opt.shiftwidth = 4 -- 2 spaces for indent width

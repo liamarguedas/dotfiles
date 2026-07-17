@@ -4,3 +4,7 @@ vim.lsp.config("ruff", {
 		client.server_capabilities.documentFormattingProvider = false
 	end,
 })
+
+if vim.fn.executable("ruff") == 1 then
+	pcall(vim.lsp.enable, "ruff")
+end

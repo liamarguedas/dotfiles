@@ -16,7 +16,7 @@ require("lazy").setup({
 	{ import = "liamarguedas.plugins" },
 }, {
 	checker = {
-		enabled = true,
+		enabled = false,
 		notify = false,
 	},
 	change_detection = {
