@@ -98,18 +98,5 @@ return {
 
         -- Load extensions if needed
         -- telescope.load_extension("fzf")
-
-        -- Keymaps
-        local keymap = vim.keymap.set
-        local opts = { noremap = true, silent = true }
-
-        keymap("n", "<leader>ff", builtin.find_files, { desc = "Find Files" })
-        keymap("n", "<leader>fg", builtin.live_grep, { desc = "Live Grep" })
-        keymap("n", "<leader>fb", builtin.buffers, { desc = "Find Buffers" })
-        keymap("n", "<leader>fh", builtin.help_tags, { desc = "Help Tags" })
-        keymap("n", "<leader>fr", builtin.oldfiles, { desc = "Recent Files" })
-        keymap("n", "<leader>fs", builtin.grep_string, { desc = "Grep String" })
-        keymap("n", "<leader>fc", builtin.commands, { desc = "Commands" })
-        keymap("n", "<leader>fk", builtin.keymaps, { desc = "Keymaps" })
     end,
 }
