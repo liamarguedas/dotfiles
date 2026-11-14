@@ -5,11 +5,12 @@ return {
 	config = function()
 		local nvimtree = require("nvim-tree")
 
-		-- recommended settings from nvim-tree documentation
-		vim.g.loaded_netrw = 1
-		vim.g.loaded_netrwPlugin = 1
-
 		nvimtree.setup({
+			-- Take over directory buffers (so opening a folder enters nvim-tree).
+			hijack_directories = {
+				enable = true,
+				auto_open = true,
+			},
 			view = {
 				width = 40,
                 side="right",

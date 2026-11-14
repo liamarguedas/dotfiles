@@ -1,6 +1,19 @@
 vim.cmd("let g:netrw_liststyle = 3")
 vim.cmd("let g:tmux_navigator_disable_netrw_workaround = 1")
 
+-- When Neovim is started on a directory (e.g. `nvim .`), open nvim-tree instead
+-- of the plain netrw listing. This triggers nvim-tree's lazy (cmd) load only in
+-- that case, so normal file opens keep the fast startup.
+vim.api.nvim_create_autocmd("VimEnter", {
+	callback = function(data)
+		local is_directory = vim.fn.isdirectory(data.file) == 1
+		if is_directory then
+			vim.cmd.cd(data.file)
+			vim.cmd("NvimTreeOpen")
+		end
+	end,
+})
+
 local opt = vim.opt
 
 opt.relativenumber = true

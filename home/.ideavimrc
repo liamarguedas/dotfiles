@@ -1,0 +1,23 @@
+" ===========================
+" Custom Keymaps (from Neovim)
+" ===========================
+
+" Set leader key to space
+let mapleader = " "
+
+" --- Escape mappings ---
+" qq or QQ in insert, visual, or command mode → exit to normal mode
+imap qq <Esc>
+imap QQ <Esc>
+vmap qq <Esc>
+vmap QQ <Esc>
+
+" --- Disable recording macro with 'q' ---
+nnoremap q <Nop>
+
+" --- Make 'x' delete without yanking ---
+nnoremap x "_x
+
+" --- Number increment/decrement ---
+nnoremap <leader>= <C-a>
+nnoremap <leader>- <C-x>

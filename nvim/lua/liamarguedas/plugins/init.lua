@@ -1,13 +1,7 @@
-return {
-	require("liamarguedas.plugins.lsp"),
-	require("liamarguedas.plugins.nvim-cmp"),
-	require("liamarguedas.plugins.treesitter"),
-	require("liamarguedas.plugins.telescope"),
-	require("liamarguedas.plugins.comment"),
-	require("liamarguedas.plugins.autopairs"),
-	require("liamarguedas.plugins.nvim-tree"),
-	require("liamarguedas.plugins.conform"),
-	require("liamarguedas.plugins.colorscheme"),
-	require("liamarguedas.plugins.lualine"),
-	require("liamarguedas.plugins.fine-cmdline"),
-}
+-- This folder is imported by lazy.nvim via { import = "liamarguedas.plugins" }.
+-- lazy.nvim automatically discovers and loads every other spec file in this
+-- folder, each of which declares its own lazy-loading triggers (event, cmd, ft,
+-- keys). Do NOT require the sibling specs here: doing so forces them all to load
+-- eagerly at startup and defeats lazy-loading. This file intentionally returns
+-- an empty spec.
+return {}

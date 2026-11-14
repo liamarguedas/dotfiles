@@ -31,5 +31,10 @@ return {
 				vim.keymap.set("n", "]d", vim.diagnostic.goto_next, opts)
 			end,
 		})
+
+		-- Python LSP setup (loaded lazily with lspconfig, not at startup).
+		-- pyright provides go-to-definition/declaration (textDocument/definition).
+		require("liamarguedas.lsp.pyright")
+		require("liamarguedas.lsp.ruff")
 	end,
 }
