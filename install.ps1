@@ -47,6 +47,7 @@ $Links = @(
     @{ Source = 'claude\statusline.ps1';                         Target = "$HOME\.claude\statusline.ps1" }
     @{ Source = 'claude\steering';                               Target = "$HOME\.claude\steering" }
     @{ Source = 'claude\skills';                                 Target = "$HOME\.claude\skills" }
+    @{ Source = 'claude\agents';                                 Target = "$HOME\.claude\agents" }
 )
 
 function Get-LinkTarget($Item) {

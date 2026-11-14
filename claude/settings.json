@@ -34,8 +34,7 @@
       "effortLevel": "low"
     },
     "claude-opus-5-5": {
-      "effortLevel": "medium",
-      "autoCompactWindow": "auto"
+      "effortLevel": "medium"
     }
   },
   "pluginConfigs": {
@@ -45,7 +44,5 @@
       }
     }
   },
-  "autoUpdatesChannel": "latest",
-  "theme": "dark-daltonized",
-  "autoContinueAtUsageLimit": false
+  "theme": "dark-daltonized"
 }
