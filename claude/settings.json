@@ -44,5 +44,31 @@
       }
     }
   },
-  "theme": "dark-daltonized"
+  "theme": "dark-daltonized",
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/Users/Admin/.claude/hooks/ruff-format.ps1",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "startup",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "powershell -NoProfile -ExecutionPolicy Bypass -File C:/Users/Admin/.claude/hooks/check-links.ps1",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  }
 }

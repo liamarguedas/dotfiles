@@ -32,7 +32,7 @@ The script is idempotent, so re-running it is safe.
 | `home/.gitconfig` | `~\.gitconfig` | symlink |
 | `home/.ideavimrc` | `~\.ideavimrc` | symlink |
 | `claude/CLAUDE.md`, `settings.json`, `statusline.ps1` | `~\.claude\` | symlink |
-| `claude/steering/`, `claude/skills/`, `claude/agents/` | `~\.claude\` | junction |
+| `claude/steering/`, `claude/skills/`, `claude/agents/`, `claude/hooks/` | `~\.claude\` | junction |
 
 The mapping lives in one place: the `$Links` table at the top of `install.ps1`.
 To track a new config, move it into the repo, add a row there, and run the script.
