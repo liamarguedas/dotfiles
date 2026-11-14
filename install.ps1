@@ -61,7 +61,10 @@ function Get-State($Source, $Target) {
     $item = Get-Item -LiteralPath $Target -Force -ErrorAction SilentlyContinue
     if (-not $item) { return 'missing' }
     if (-not $item.LinkType) { return 'not linked' }
-    if ((Get-LinkTarget $item) -ieq $Source.TrimEnd('\')) { return 'ok' }
+    if ((Get-LinkTarget $item) -ieq $Source.TrimEnd('\')) {
+        if (-not (Test-Path -LiteralPath $Source)) { return 'dangling' }
+        return 'ok'
+    }
     return "wrong target ($(Get-LinkTarget $item))"
 }
 
