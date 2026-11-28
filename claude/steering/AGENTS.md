@@ -6,6 +6,7 @@ These are common instructions for Liam's agents across all scenarios.
 
 - Never use the em dash "—". Use a plain dash "-" instead.
 - Never manually modify CHANGELOG.md files or any files that are marked as auto-generated.
+- Never add Claude as contributor in Git commits.
 - When writing or substantially editing long Markdown files, put each full sentence on its own line.
   Preserve normal Markdown structure, but avoid wrapping multiple sentences onto one physical line.
 - When making technical decisions, do not give much weight to development cost.
