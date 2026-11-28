@@ -1,9 +1,46 @@
 local wezterm = require("wezterm")
 local mux = wezterm.mux
 
+-- Custom tab titles: show the current folder name instead of the process
+-- (e.g. "pwsh.exe"). Falls back to any explicitly set tab title.
+wezterm.on("format-tab-title", function(tab, tabs, panes, config, hover, max_width)
+	-- If a title was set explicitly (e.g. via `wezterm cli set-tab-title`), use it.
+	if tab.tab_title and #tab.tab_title > 0 then
+		return " " .. tab.tab_title .. " "
+	end
+
+	local pane = tab.active_pane
+	local title = "shell"
+
+	-- Derive the folder name from the pane's current working directory.
+	local cwd = pane.current_working_dir
+	if cwd then
+		local path = cwd.file_path or tostring(cwd)
+		-- Strip trailing slash, then take the last path component.
+		path = path:gsub("[/\\]+$", "")
+		local folder = path:match("([^/\\]+)$")
+		if folder and #folder > 0 then
+			title = folder
+		end
+	end
+
+	return " " .. (tab.tab_index + 1) .. ": " .. title .. " "
+end)
+
 wezterm.on("gui-startup", function()
+	local screen_width = 2560
+	local screen_height = 1400
+	local window_width = 1920
+	local window_height = 1080
+
+	local x = math.floor((screen_width - window_width) / 2)
+	local y = math.floor((screen_height - window_height) / 2)
+
 	local _, _, window = mux.spawn_window({})
-	window:gui_window():maximize()
+	local gui_window = window:gui_window()
+
+	gui_window:set_inner_size(window_width, window_height)
+	gui_window:set_position(x, y)
 end)
 
 function readjust_font_size(window, pane)
