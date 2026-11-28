@@ -31,6 +31,9 @@ The script is idempotent, so re-running it is safe.
 | `windows-terminal/settings.json` | Windows Terminal `LocalState\settings.json` | symlink |
 | `home/.gitconfig` | `~\.gitconfig` | symlink |
 | `home/.ideavimrc` | `~\.ideavimrc` | symlink |
+| `home/.config/git/ignore` | `~\.config\git\ignore` (global gitignore) | symlink |
+| `vscode/settings.json` | `%APPDATA%\Code\User\settings.json` | symlink |
+| `opencode/opencode.jsonc` | `~\.config\opencode\opencode.jsonc` | symlink |
 | `claude/CLAUDE.md`, `settings.json`, `statusline.ps1` | `~\.claude\` | symlink |
 | `claude/steering/`, `claude/skills/`, `claude/agents/`, `claude/hooks/` | `~\.claude\` | junction |
 

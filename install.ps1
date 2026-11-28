@@ -42,6 +42,9 @@ $Links = @(
     @{ Source = 'windows-terminal\settings.json';                Target = "$Terminal\settings.json" }
     @{ Source = 'home\.gitconfig';                               Target = "$HOME\.gitconfig" }
     @{ Source = 'home\.ideavimrc';                               Target = "$HOME\.ideavimrc" }
+    @{ Source = 'home\.config\git\ignore';                       Target = "$HOME\.config\git\ignore" }
+    @{ Source = 'vscode\settings.json';                          Target = "$env:APPDATA\Code\User\settings.json" }
+    @{ Source = 'opencode\opencode.jsonc';                       Target = "$HOME\.config\opencode\opencode.jsonc" }
     @{ Source = 'claude\CLAUDE.md';                              Target = "$HOME\.claude\CLAUDE.md" }
     @{ Source = 'claude\settings.json';                          Target = "$HOME\.claude\settings.json" }
     @{ Source = 'claude\statusline.ps1';                         Target = "$HOME\.claude\statusline.ps1" }
